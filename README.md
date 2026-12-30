@@ -43,3 +43,5 @@
 ## 联系
 
 [GitHub · Lucifer585-justin](https://github.com/Lucifer585-justin)
+
+[邮箱 · luxifa588@qq.com](mailto:luxifa588@qq.com)
